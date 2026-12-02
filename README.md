@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Olá! Eu sou Emanuel Boeira Martins 👋
+# Olá! Eu sou Emanuel Boeira Martins 
 
 ### Desenvolvedor em formação | C# | .NET | Backend Development
 
@@ -27,7 +27,7 @@ Atualmente, estou aprofundando meus conhecimentos em C#, .NET, desenvolvimento d
 
 ---
 
-## 🚀 Sobre mim
+##  Sobre mim
 
 - 🎓 Formação em Engenharia Mecânica pelo IFSC.
 - 💻 Conhecimentos em C, C#, Python e desenvolvimento de software.
@@ -38,7 +38,7 @@ Atualmente, estou aprofundando meus conhecimentos em C#, .NET, desenvolvimento d
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 ### Linguagens de programação
 
@@ -64,9 +64,9 @@ Atualmente, estou aprofundando meus conhecimentos em C#, .NET, desenvolvimento d
 
 ---
 
-## 📂 Projetos em destaque
+##  Projetos em destaque
 
-### 🔹 TaskFlow API
+###  TaskFlow API
 
 API REST desenvolvida com ASP.NET Core, Entity Framework Core e PostgreSQL.
 
@@ -83,9 +83,9 @@ API REST desenvolvida com ASP.NET Core, Entity Framework Core e PostgreSQL.
 - Operações de gerenciamento de tarefas.
 - Organização em projetos e camadas.
 
-🔗 [Acessar repositório](https://github.com/EmanuelBoeira/TaskFlow)
+ [Acessar repositório](https://github.com/EmanuelBoeira/TaskFlow)
 
-### 🔹 Analise de Dados de Viagens Públicas 
+###  Analise de Dados de Viagens Públicas 
 
 Este projeto foi realizado como atividade avaliativa para o curso de Análise de Dados com Python oferecido pelo SCTEC em parceria com o SENAI. 
 O projeto busca realizar uma análise exploratória com Python e montagem das camadas medalion no SGBD PostgreSQL.
@@ -103,12 +103,12 @@ O projeto busca realizar uma análise exploratória com Python e montagem das ca
 - Montagem das camadas raw, silver e gold da arquitetura medalion.
 - Plotagem de gráficos.
 
-🔗 [Acessar repositório](https://github.com/EmanuelBoeira/SCTEC-projeto-avaliativo-2)
+ [Acessar repositório](https://github.com/EmanuelBoeira/SCTEC-projeto-avaliativo-2)
 
 
 ---
 
-## 🎓 Formação e cursos
+##  Formação e cursos
 
 - **Bacharelado em Engenharia Mecânica** — IFSC (2020–2025).
 - **Análise de Dados (300h)** — SENAI (2026–2027).
@@ -116,7 +116,7 @@ O projeto busca realizar uma análise exploratória com Python e montagem das ca
 
 ---
 
-## 📈 Objetivos profissionais
+##  Objetivos profissionais
 
 Meu objetivo é consolidar minha carreira na área de desenvolvimento de software, aprofundando meus conhecimentos em:
 
@@ -135,7 +135,8 @@ Meu objetivo é consolidar minha carreira na área de desenvolvimento de softwar
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EmanuelBoeira)
 
-📧 **E-mail:** boeira050@gmail.com
+**E-mail:** boeira050@gmail.com
+**Tel:** (49) 99935-9686
 
 ---
 
