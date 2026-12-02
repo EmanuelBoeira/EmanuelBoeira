@@ -136,6 +136,7 @@ Meu objetivo é consolidar minha carreira na área de desenvolvimento de softwar
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EmanuelBoeira)
 
 **E-mail:** boeira050@gmail.com
+
 **Tel:** (49) 99935-9686
 
 ---
